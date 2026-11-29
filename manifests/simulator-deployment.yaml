@@ -1,0 +1,28 @@
+
+
+apiVersion: apps/v1
+kind: Deployment
+metadata:
+ name: simullator
+ namespace: axion
+spec:
+  selector:
+    matchLabels:
+      app: simullator
+  template:
+    metadata:
+      labels:
+        app: simullator
+    spec:
+      containers:
+      - name: simullator
+        image: akscon001.azurecr.io/axion-simulator:v1
+        ports: 
+        - containerPort: 8000
+        env:  
+        - name: API_URL
+          value: "http://axion-ingestion-service.axion.svc.cluster.local:8000/api/v1/telemetry/ingest"
+        - name: INTERVAL_SECONDS
+          value: "5"
+        - name: DATABASE_URL
+          value: "postgresql://axion:axion123@postgres:5432/axiondb"

@@ -1,0 +1,6 @@
+projectKey=axion-data-simulator
+serverUrl=http://localhost:9000
+serverVersion=25.12.0.117093
+dashboardUrl=http://localhost:9000/dashboard?id=axion-data-simulator
+ceTaskId=5378c2e3-cb9c-49dd-921d-3dce0a14a25e
+ceTaskUrl=http://localhost:9000/api/ce/task?id=5378c2e3-cb9c-49dd-921d-3dce0a14a25e
